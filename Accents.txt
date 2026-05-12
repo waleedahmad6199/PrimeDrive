@@ -1,0 +1,24 @@
+⚡ Accent Options 
+
+Teal / Aqua → modern, trustworthy
+
+--primary-accent: #14b8a6;   /* teal */
+--secondary-accent: #06b6d4; /* cyan/aqua */
+
+
+Purple / Magenta → premium, luxurious
+
+--primary-accent: #a78bfa;   /* light purple */
+--secondary-accent: #c084fc; /* magenta tint */
+
+
+Red / Coral → sporty, energetic
+
+--primary-accent: #f87171;   /* soft red */
+--secondary-accent: #fb7185; /* coral */
+
+
+Green / Lime → eco-friendly, fresh vibe
+
+--primary-accent: #4ade80;   /* green */
+--secondary-accent: #22c55e; /* lime */

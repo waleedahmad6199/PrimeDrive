@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-color: #1f2933; /* graphite base */
+  --secondary-color: #374151; /* slate/navy surfaces */
+
+  --background-color: #0a0f14;
+  --surface-color: #121821;
+  --border-color: #1f2933;
+
+  --text-color: #e6e8eb;
+  --muted-text-color: #9aa4b2;
+
+  --primary-font: "Inter", sans-serif;
+
+  --primary-accent: #14b8a6; /* teal */
+  --secondary-accent: #06b6d4; /* cyan/aqua */
+}
+
+[data-theme="light"] {
+  --primary-color: #f1f5f9; /* very light gray */
+  --secondary-color: #e5e7eb; /* surfaces/cards */
+
+  --background-color: #ffffff;
+  --surface-color: #f8fafc;
+  --border-color: #d1d5db;
+
+  --text-color: #111827;
+  --muted-text-color: #6b7280;
+
+  --primary-font: "Inter", sans-serif;
+
+  /* pick same accent pair as dark theme */
+  --primary-accent: #14b8a6;
+  --secondary-accent: #06b6d4;
+}
